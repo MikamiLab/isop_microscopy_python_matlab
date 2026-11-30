@@ -90,6 +90,15 @@
   - Convert posture into angle series, analyze and visualize dynamics.  
   - Used in: *Fig. 2d; Supplementary Figure 3a, 3b, and 3d*
 
+---
+
+## Realtime cell tracking
+- **realtime_tracking/realtime_celltracking_v1.ipynb**  
+  - Perform realtime cell tracking.
+  - Used in: *Extended Data Figure 8*.
+
+- **tracking_stage/app_module.py**  
+  - Functions for `main10.py`.
 
 ---
 
