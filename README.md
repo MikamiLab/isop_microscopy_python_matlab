@@ -97,8 +97,8 @@
   - Perform realtime cell tracking.
   - Used in: *Extended Data Figure 8*.
 
-- **tracking_stage/app_module.py**  
-  - Functions for `main10.py`.
+- **realtime_tracking/util**  
+  - Include functions for `realtime_celltracking_v1.ipynb`.
 
 ---
 
