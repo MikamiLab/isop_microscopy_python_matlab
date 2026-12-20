@@ -1,0 +1,7 @@
+muscle_id,animal_id,panel,muscle_label,leg,display_leg,position,segment,source_sheet,source_range,n_volumes,reused_fig3c
+T1_Leg4-L_seg1,T1,10d,"L-4, 1st segment",Leg4-L,L-4,,1,Fig. 3c,A2:E666,665,True
+T1_Leg4-R_seg2,T1,10d,"R-4, 2nd segment",Leg4-R,R-4,,2,Supplementary Fig. 11d-f,A3:E667,665,False
+T2_Leg4-L_seg1,T2,10e,"L-4, 1st segment",Leg4-L,L-4,,1,Supplementary Fig. 11d-f,G3:K602,600,False
+T2_Leg4-R_seg1,T2,10e,"R-4, 1st segment",Leg4-R,R-4,,1,Supplementary Fig. 11d-f,M3:Q602,600,False
+T3_Leg3-R_inner_seg1,T3,10f,"R-3 (inner), 1st segment",Leg3-R,R-3,inner,1,Supplementary Fig. 11d-f,S3:W602,600,False
+T3_Leg3-R_outer_seg1,T3,10f,"R-3 (outer), 1st segment",Leg3-R,R-3,outer,1,Supplementary Fig. 11d-f,Y3:AC602,600,False

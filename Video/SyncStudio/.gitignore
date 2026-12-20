@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+demo/
+inputs/
+logs/
+sync_export_*/
+output/
+session.json
+frame_map.csv
+export_metadata.json

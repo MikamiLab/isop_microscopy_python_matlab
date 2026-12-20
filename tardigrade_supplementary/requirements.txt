@@ -1,0 +1,4 @@
+numpy==2.3.5
+matplotlib==3.10.8
+# For interactive notebook use:
+ipykernel==7.2.0
