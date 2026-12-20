@@ -1,0 +1,5 @@
+# Preserve checksummed Worms 2–4 source files across Windows/Linux checkouts.
+Other_Codes/SuppFig3c_3d_Worm2to4_data/* -text
+Other_Codes/SuppFig3c_3d_Worm2to4.ipynb -text
+Other_Codes/SuppFig3c_3d_Worm2to4_README.md -text
+Other_Codes/SuppFig3c_3d_Worm2to4_manifest.json -text
