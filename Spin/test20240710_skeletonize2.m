@@ -7,7 +7,7 @@ function test20240710_skeletonize2
 
 
 %%% parameters
-pathImage = 'C:\Users\toyo\Desktop\20240508-185610tdTomato-10mW-1\rec matching10fps_8bit.tif';
+pathImage = fullfile(pwd, 'rec matching10fps_8bit.tif');
 radiusVarianceFilter = 2;
 radiusDilationFilter = 2;
 minSizeObject = 10000;
