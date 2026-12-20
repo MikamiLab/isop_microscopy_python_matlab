@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "revision_date": "2026-12-16",
+  "title": "Worms 2–4 source data and reproduction code for Supplementary Fig. 3c–d",
+  "path_base": "Other_Codes",
+  "figure_mapping": [
+    {
+      "content": "Reordered neuronal activity and behavior",
+      "current_figure": "Supplementary Fig. 3c",
+      "earlier_aggregate_sheet": "Supplementary Fig. 3b"
+    },
+    {
+      "content": "Pairwise zero-lag Pearson correlation matrices",
+      "current_figure": "Supplementary Fig. 3d",
+      "earlier_aggregate_sheet": "Supplementary Fig. 3c"
+    }
+  ],
+  "historical_aggregate_workbook": "ISOP_Supplementary Data_v11(CommunBiol).xlsx",
+  "reference_source_workbook": {
+    "filename": "SuppFig3c_3d_SourceData_v2.xlsx",
+    "sha256": "0d61b172ef6fe1d5a57f01920c6e91576301ea5489c855765b299a07c5e322a6",
+    "already_uses_current_3c_3d_numbering": true
+  },
+  "source_archive": {
+    "filename": "ISOP_SuppFig3_GitHub_minimal.zip",
+    "sha256": "e4c3d85786b85398c33e017625b63f4d169d224b4ac6c78a42d441e7a374b02d"
+  },
+  "input_csv_files_byte_identical_to_source_archive": true,
+  "analysis_code_ast_unchanged_from_source_archive": true,
+  "analysis": {
+    "input_values": "Previously processed activity; no additional smoothing, bleaching correction, or normalization in this notebook.",
+    "correlation": "Pearson r at zero lag; pairwise complete finite observations; minimum three observations; undefined correlations remain NaN.",
+    "behavior_codes": {
+      "0": "Coiling",
+      "1": "Forward",
+      "2": "Backward",
+      "3": "Pause"
+    },
+    "selection_rule": "abs(r) > 0.3; descriptive threshold, not a significance test",
+    "sorting": "Exclusive overlap groups with F, B, P, C priority; descending maximum abs(r) within each group; unselected neurons retain original input order.",
+    "identifiers": "Input CSV columns retain original neuron IDs. Figure display IDs are reassigned after sorting. The exported mapping must be used to associate display labels with the original segmentation/tracking identities.",
+    "id_mapping_output": "SuppFig3c_3d_Worm2to4_output/SuppFig3_new_to_original_neuron_ID.csv",
+    "correlation_palette": "Unchanged approximation sampled from a previously supplied correlation-matrix PDF; does not affect numerical coefficients.",
+    "correlation_display_limits": [
+      -0.6,
+      0.6
+    ],
+    "numeric_coefficients_clipped_to_display_limits": false,
+    "worm_3_coiling_indicator_displayed": false
+  },
+  "records": [
+    {
+      "worm": 2,
+      "input_csv": "SuppFig3c_3d_Worm2to4_data/Worm2.csv",
+      "time_points": 1000,
+      "neurons": 40,
+      "missing_activity_values": 0,
+      "time_s_min_max": [
+        0.0,
+        196.102
+      ],
+      "behavior_time_point_counts": {
+        "Forward": 676,
+        "Backward": 221,
+        "Pause": 78,
+        "Coiling": 25
+      },
+      "effective_n_finite_displayed_offdiagonal_correlations": [
+        1000,
+        1000
+      ],
+      "effective_n_neuron_behavior_correlations": [
+        1000,
+        1000
+      ]
+    },
+    {
+      "worm": 3,
+      "input_csv": "SuppFig3c_3d_Worm2to4_data/Worm3.csv",
+      "time_points": 1000,
+      "neurons": 52,
+      "missing_activity_values": 2,
+      "time_s_min_max": [
+        0.0,
+        196.101
+      ],
+      "behavior_time_point_counts": {
+        "Forward": 740,
+        "Backward": 218,
+        "Pause": 42,
+        "Coiling": 0
+      },
+      "effective_n_finite_displayed_offdiagonal_correlations": [
+        998,
+        1000
+      ],
+      "effective_n_neuron_behavior_correlations": [
+        998,
+        1000
+      ]
+    },
+    {
+      "worm": 4,
+      "input_csv": "SuppFig3c_3d_Worm2to4_data/Worm4.csv",
+      "time_points": 1000,
+      "neurons": 72,
+      "missing_activity_values": 16,
+      "time_s_min_max": [
+        0.0,
+        196.102
+      ],
+      "behavior_time_point_counts": {
+        "Forward": 921,
+        "Backward": 46,
+        "Pause": 14,
+        "Coiling": 19
+      },
+      "effective_n_finite_displayed_offdiagonal_correlations": [
+        991,
+        1000
+      ],
+      "effective_n_neuron_behavior_correlations": [
+        994,
+        1000
+      ]
+    }
+  ],
+  "validation": {
+    "execution_method": "All code cells compiled and executed in order in one Python context with the Agg Matplotlib backend; no Jupyter frontend/kernel was installed in the audit environment.",
+    "versions": {
+      "python": "3.12.16",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "matplotlib": "3.10.8"
+    },
+    "reference_workbook_comparisons": [
+      {
+        "worm": 2,
+        "time_points": 1000,
+        "neurons": 40,
+        "matrix_shape": [
+          44,
+          44
+        ],
+        "missing_activity_values": 0,
+        "selected_neurons": 8,
+        "source_workbook_max_abs_difference": {
+          "time": 1.0231815394945443e-12,
+          "activity": 1.996860662031863e-07,
+          "behavior": 0.0,
+          "correlation": 2.220446049250313e-16
+        },
+        "activity_missing_positions_match_source_workbook": true,
+        "independent_pandas_correlation_max_abs_difference": 1.4432899320127035e-15,
+        "activity_matches_source_workbook_at_absolute_tolerance_1e_minus_12": false
+      },
+      {
+        "worm": 3,
+        "time_points": 1000,
+        "neurons": 52,
+        "matrix_shape": [
+          55,
+          55
+        ],
+        "missing_activity_values": 2,
+        "selected_neurons": 13,
+        "source_workbook_max_abs_difference": {
+          "time": 2.842170943040401e-14,
+          "activity": 8.881784197001252e-16,
+          "behavior": 0.0,
+          "correlation": 3.3306690738754696e-16
+        },
+        "activity_missing_positions_match_source_workbook": true,
+        "independent_pandas_correlation_max_abs_difference": 1.2212453270876722e-15,
+        "activity_matches_source_workbook_at_absolute_tolerance_1e_minus_12": true
+      },
+      {
+        "worm": 4,
+        "time_points": 1000,
+        "neurons": 72,
+        "matrix_shape": [
+          76,
+          76
+        ],
+        "missing_activity_values": 16,
+        "selected_neurons": 10,
+        "source_workbook_max_abs_difference": {
+          "time": 1.4210854715202004e-14,
+          "activity": 2.220446049250313e-16,
+          "behavior": 0.0,
+          "correlation": 3.3306690738754696e-16
+        },
+        "activity_missing_positions_match_source_workbook": true,
+        "independent_pandas_correlation_max_abs_difference": 1.609823385706477e-15,
+        "activity_matches_source_workbook_at_absolute_tolerance_1e_minus_12": true
+      }
+    ],
+    "neuron_id_mapping_exact_match_rows": 164,
+    "known_preexisting_difference": "Worm 2 activity in the original CSV differs from the supplied source-data workbook by up to 1.996860662031863e-7. The CSV contains values with fewer decimal digits. This update preserves the CSV, and the correlation matrices still reproduce the workbook to floating-point precision."
+  },
+  "files": [
+    {
+      "path": "SuppFig3c_3d_Worm2to4.ipynb",
+      "bytes": 18441,
+      "sha256": "e953b45ceb3ec19e6bf503c18bb85239f48af71befadb73436fef3b3b3269745"
+    },
+    {
+      "path": "SuppFig3c_3d_Worm2to4_README.md",
+      "bytes": 7226,
+      "sha256": "c6e1637555aba520df90033c53f16c6a2bec2081cc01215830d9295d3312a3a2"
+    },
+    {
+      "path": "SuppFig3c_3d_Worm2to4_data/Worm2.csv",
+      "bytes": 736426,
+      "sha256": "b7c7abb743ed39fb5677cf71d630fa888a1f6b7c86d5414bcf4f00d7e5da0c3e"
+    },
+    {
+      "path": "SuppFig3c_3d_Worm2to4_data/Worm3.csv",
+      "bytes": 1056041,
+      "sha256": "6c00ed02c945c51ba2fa54a1b888964a47595f0c38070d02a6352295a9669c29"
+    },
+    {
+      "path": "SuppFig3c_3d_Worm2to4_data/Worm4.csv",
+      "bytes": 1461155,
+      "sha256": "ab46e041868d0bf510fd46b500a966f72cdbbc91dc527fa639d588e843632866"
+    },
+    {
+      "path": "SuppFig3c_3d_Worm2to4_data/correlation_palette.csv",
+      "bytes": 15528,
+      "sha256": "ac1eb5e64a8fe65e85d9f95f81d78baa2d4b5fdf565ae4d74d52a86f0aa9551f"
+    }
+  ],
+  "manifest_self_checksum_included": false
+}
