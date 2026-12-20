@@ -1,0 +1,217 @@
+{
+  "figure": "Supplementary Fig. 10d–f",
+  "voxel_size_um": 0.4095,
+  "fluorescence_offset_counts": 100,
+  "camera_timestamp_header_values": 6,
+  "camera_frames_per_volume": 15,
+  "camera_timestamp_unit": "microseconds",
+  "colors": {
+    "length": "#1E90FF",
+    "ratio": "#1E90FF",
+    "gcamp6s": "#008000",
+    "mcherry": "#FF00FF"
+  },
+  "datasets": [
+    {
+      "id": "T1_Leg4-L_seg1",
+      "animal": 1,
+      "panel": "d",
+      "leg": "Leg4-L",
+      "segment": 1,
+      "reused_fig3c": true,
+      "source_sheet": "Fig. 3c",
+      "n_volumes": 665,
+      "last_time_s": 64.84562087,
+      "expected_pearson_r": -0.7181506230165947,
+      "y_axes": {
+        "length": {
+          "min": 0.0,
+          "max": 40.0,
+          "tick": 10.0
+        },
+        "fluorescence": {
+          "min": 0.0,
+          "max": 400.0,
+          "tick": 100.0
+        },
+        "ratio": {
+          "min": 0.0,
+          "max": 4.0,
+          "tick": 1.0
+        }
+      },
+      "position": "",
+      "label": "L-4, 1st segment",
+      "source_range": "A2:E666",
+      "display_leg": "L-4"
+    },
+    {
+      "id": "T1_Leg4-R_seg2",
+      "animal": 1,
+      "panel": "d",
+      "leg": "Leg4-R",
+      "segment": 2,
+      "reused_fig3c": false,
+      "source_sheet": "Supplementary Fig. 11d-f",
+      "n_volumes": 665,
+      "last_time_s": 64.84562087,
+      "expected_pearson_r": 0.3010581857385457,
+      "y_axes": {
+        "length": {
+          "min": 0.0,
+          "max": 40.0,
+          "tick": 10.0
+        },
+        "fluorescence": {
+          "min": 0.0,
+          "max": 400.0,
+          "tick": 100.0
+        },
+        "ratio": {
+          "min": 0.0,
+          "max": 4.0,
+          "tick": 1.0
+        }
+      },
+      "position": "",
+      "label": "R-4, 2nd segment",
+      "source_range": "A3:E667",
+      "display_leg": "R-4"
+    },
+    {
+      "id": "T2_Leg4-L_seg1",
+      "animal": 2,
+      "panel": "e",
+      "leg": "Leg4-L",
+      "segment": 1,
+      "reused_fig3c": false,
+      "source_sheet": "Supplementary Fig. 11d-f",
+      "n_volumes": 600,
+      "last_time_s": 58.515727043151855,
+      "expected_pearson_r": -0.37671403845646,
+      "y_axes": {
+        "length": {
+          "min": 0.0,
+          "max": 40.0,
+          "tick": 10.0
+        },
+        "fluorescence": {
+          "min": 0.0,
+          "max": 150.0,
+          "tick": 50.0
+        },
+        "ratio": {
+          "min": 0.0,
+          "max": 6.0,
+          "tick": 2.0
+        }
+      },
+      "position": "",
+      "label": "L-4, 1st segment",
+      "source_range": "G3:K602",
+      "display_leg": "L-4"
+    },
+    {
+      "id": "T2_Leg4-R_seg1",
+      "animal": 2,
+      "panel": "e",
+      "leg": "Leg4-R",
+      "segment": 1,
+      "reused_fig3c": false,
+      "source_sheet": "Supplementary Fig. 11d-f",
+      "n_volumes": 600,
+      "last_time_s": 58.515727043151855,
+      "expected_pearson_r": -0.47696709252275077,
+      "y_axes": {
+        "length": {
+          "min": 0.0,
+          "max": 40.0,
+          "tick": 10.0
+        },
+        "fluorescence": {
+          "min": 0.0,
+          "max": 150.0,
+          "tick": 50.0
+        },
+        "ratio": {
+          "min": 0.0,
+          "max": 6.0,
+          "tick": 2.0
+        }
+      },
+      "position": "",
+      "label": "R-4, 1st segment",
+      "source_range": "M3:Q602",
+      "display_leg": "R-4"
+    },
+    {
+      "id": "T3_Leg3-R_inner_seg1",
+      "animal": 3,
+      "panel": "f",
+      "leg": "Leg3-R",
+      "segment": 1,
+      "reused_fig3c": false,
+      "source_sheet": "Supplementary Fig. 11d-f",
+      "n_volumes": 600,
+      "last_time_s": 58.51575708389282,
+      "expected_pearson_r": -0.6347978371466809,
+      "y_axes": {
+        "length": {
+          "min": 0.0,
+          "max": 30.0,
+          "tick": 10.0
+        },
+        "fluorescence": {
+          "min": 0.0,
+          "max": 400.0,
+          "tick": 100.0
+        },
+        "ratio": {
+          "min": 0.0,
+          "max": 4.0,
+          "tick": 1.0
+        }
+      },
+      "position": "inner",
+      "label": "R-3 (inner), 1st segment",
+      "source_range": "S3:W602",
+      "display_leg": "R-3"
+    },
+    {
+      "id": "T3_Leg3-R_outer_seg1",
+      "animal": 3,
+      "panel": "f",
+      "leg": "Leg3-R",
+      "segment": 1,
+      "reused_fig3c": false,
+      "source_sheet": "Supplementary Fig. 11d-f",
+      "n_volumes": 600,
+      "last_time_s": 58.51575708389282,
+      "expected_pearson_r": -0.6955827652796364,
+      "y_axes": {
+        "length": {
+          "min": 0.0,
+          "max": 30.0,
+          "tick": 10.0
+        },
+        "fluorescence": {
+          "min": 0.0,
+          "max": 400.0,
+          "tick": 100.0
+        },
+        "ratio": {
+          "min": 0.0,
+          "max": 4.0,
+          "tick": 1.0
+        }
+      },
+      "position": "outer",
+      "label": "R-3 (outer), 1st segment",
+      "source_range": "Y3:AC602",
+      "display_leg": "R-3"
+    }
+  ],
+  "figure_number": 10,
+  "source_workbook": "ISOP_Supplementary Data_v11(CommunBiol).xlsx",
+  "source_sheet_note": "Historical worksheet names identify the supplied source workbook. Current figure panels are Supplementary Fig. 10d–f."
+}
