@@ -1,10 +1,18 @@
 # Worm head posture and TDE-RICA
 
-These are Y. Toyoshima’s study-specific MATLAB functions for Fig. 2d and Supplementary Fig. 7. The upstream [TDE-RICA project](https://github.com/YuToyoshima/TDE-RICA) describes the general method. The implementation here uses MATLAB rica and local delay-embedding functions.
+Y. Toyoshima provided the study-specific MATLAB functions for Worm 1 (Fig. 2d and Supplementary Fig. 7). They use MATLAB `rica` and local delay-embedding functions. No separate TDE-RICA checkout is required.
 
-## Recording and environment
+## Use the original results
 
-Use MATLAB (R2023b is listed in the study reporting summary), Image Processing Toolbox, Statistics and Machine Learning Toolbox and Signal Processing Toolbox. The functions read a multipage, 8-bit grayscale brightfield TIFF sampled at 10 Hz. They do not read fluorescence HDF5 files. The original example refers to recording 20240508-185610tdTomato-10mW-1. The input, fitted model and original random state are not bundled here.
+[Worm1_TDE_RICA.mat](results/Worm1_TDE_RICA.mat) contains the seven normalized motifs and their aligned amplitude traces. See [array definitions and MATLAB examples](results/README.md) to inspect the results without refitting. The fitted model object and random state are not included.
+
+## Refit from the brightfield stack
+
+The analysis input for recording 20240508-185610 is `rec matching10fps_8bit.tif` (640 × 480 pixels, 1,999 grayscale frames, nominally 10 Hz). Use this time-matched stack rather than passing an AVI or fluorescence HDF5 file directly to the function. The stack is separate from this code archive.
+
+TIFF SHA-256: `a4f35c9cfad0cd8786c6929c85372207ed426ba7666d4f364e38e1eac0435f83`.
+
+Use MATLAB (R2023b is listed in the study reporting summary), Image Processing Toolbox, Statistics and Machine Learning Toolbox and Signal Processing Toolbox.
 
 ## Run
 
