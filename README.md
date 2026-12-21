@@ -13,6 +13,8 @@ Supplementary Movies 6 and 7.
 
 | Current manuscript item | Data, code, and instructions |
 | --- | --- |
+| Fig. 2d and Supplementary Fig. 7 (Worm 1) | [TDE-RICA workflow](Spin/README.md) and [seven motifs and amplitudes](Spin/results/README.md) |
+| Fig. 2g | [Plot the final speeds and tracking error rates](Other_Codes/Local_velocity_ErrorRate.ipynb) |
 | Supplementary Fig. 3c: neuronal-activity and behavioral-state time series for Worms 2–4; Supplementary Fig. 3d: correlation maps | [Worms 2–4 notebook and source data](Other_Codes/SuppFig3c_3d_Worm2to4_README.md) |
 | Supplementary Fig. 10d–f: six muscle fibers from three tardigrades, including the Fig. 3c fiber | [Tardigrade source data, identifier mapping, and reproduction code](tardigrade_supplementary/README.md) |
 | Supplementary Movies 6 and 7: Tardigrades 2 and 3 | [Brightfield/fluorescence synchronization and export tool](Video/SyncStudio/README.md) |
@@ -187,7 +189,7 @@ See [the study-specific TDE-RICA workflow](Spin/README.md) for dependencies, req
   - Used in: *Supplementary Fig. 6a*
 
 - **[Other_Codes/Local_velocity_ErrorRate.ipynb](Other_Codes/Local_velocity_ErrorRate.ipynb)**  
-  - Visualize mean apparent speed vs error rate.  
+  - Plot the 34 final speed values and their paired error rates at 5 and 50 volumes/s. The notebook uses the plotted values from the source data. It does not estimate speed from images.<br>
   - Used in: *Fig. 2g*
 
 - **[Other_Codes/tardigrade_3D_distance_mCherry_GCaMP6s_Ratio.ipynb](Other_Codes/tardigrade_3D_distance_mCherry_GCaMP6s_Ratio.ipynb)**  
