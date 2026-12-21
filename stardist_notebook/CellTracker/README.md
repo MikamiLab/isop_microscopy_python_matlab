@@ -54,6 +54,20 @@ Segmentation and tracking also require the corresponding trained model files,
 dataset settings, and any required initial labels/coordinates. Review the
 chosen notebook's paths and model names before execution.
 
+## TrackerLite weights
+
+For the upstream implementation see [3DeeCellTracker v1.0.1](https://doi.org/10.5281/zenodo.25311779).
+This repository includes local changes to `trackerlite.py` and
+`coord_image_transformer.py`. Use the local modules with the study notebooks.
+
+For workflows specifying `ffn_model_name="ffn_worm4"`, TrackerLite looks
+for `ffn_models/ffn_worm4.h5` relative to the working directory unless
+`basedir` is supplied. The matching local weight file identified for this
+configuration has 2,259,732 bytes and SHA-256
+`40461551e5ff313d5f8fcdca0f2b6c9de182af1ed8b3665273a2154cb197ec69`.
+The model name is a file identifier. It does not identify the experimental
+animal. This revision does not distribute the weights.
+
 ## Environment
 
 The modules import NumPy, SciPy, scikit-image, scikit-learn, TensorFlow,
